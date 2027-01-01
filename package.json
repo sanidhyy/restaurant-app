@@ -17,7 +17,7 @@
     "css"
   ],
   "dependencies": {
-    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^15.0.5",
     "@testing-library/user-event": "^13.2.1",
     "react": "^18.3.1",
